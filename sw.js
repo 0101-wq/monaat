@@ -1,6 +1,6 @@
 /* מונעת בביקור: עבודה בלי אינטרנט. הדף נטען מהרשת כשיש חיבור (כך מתקבלים עדכונים), ומהזיכרון כשאין.
    גרסה חדשה של האפליקציה: לשנות את VERSION, ואז המטמון הישן נמחק. האפליקציה לא פונה לשרתים אחרים. */
-const VERSION = 'monaat-2026-12-10';
+const VERSION = 'monaat-2026-12-10b';
 const CORE = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png',
   './icons/maskable-512.png', './icons/apple-touch-icon.png', './icons/favicon-32.png'];
 

@@ -197,6 +197,12 @@ summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-
 .item .mt .stl.dec{color:var(--warn)}
 .st-row{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
 .st-row .st-lbl{font-size:.8rem;color:var(--muted)}
+.calc{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px}
+.calc-btn{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:6px 14px;border-radius:999px;border:1px solid var(--accent);background:var(--surface);color:var(--accent);font-size:.84rem;font-weight:600;text-decoration:none}
+.calc-btn:hover,.calc-btn:focus-visible{background:var(--accent-soft)}
+.calc-note{font-size:.76rem;color:var(--muted)}
+.calc-legend{flex-basis:100%}
+mark.fx{background:var(--accent-soft);color:inherit;font-weight:600;border-radius:4px;padding:0 3px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
 .st-btn{font:inherit;font-size:.82rem;font-weight:500;min-height:36px;padding:6px 12px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer}
 .st-btn[aria-pressed="true"]{border-color:var(--accent);background:var(--accent-soft);color:var(--accent);font-weight:700}
 .st-btn:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
@@ -567,7 +573,7 @@ textarea{width:100%;min-height:8.5rem;font:inherit;font-size:.84rem;border:1px s
       <li>בהיריון לא מוצג FIB-4, ו-SCORE2 לא מחושב כי השומנים עולים פיזיולוגית. פרופיל השומנים, Lp(a) וסקר הסוכרת מוצגים בנוסח להיריון. מעקב ההיריון עצמו (בדיקות דם, סקירות, העמסת סוכר) לא מכוסה; יש קישור לרשימת הבדיקות.</li>
       <li>PSA: רק סקר. PSA לפני טיפול בטסטוסטרון, בקשרית ב-DRE או בחשד למחלה מתקדמת, ובירור LUTS או BPH, לא מכוסים. הצ'יפ "סיכון לסרטן ערמונית" מוצג לגברים בגיל 40–69. "מוצא אפריקאי" לקוח מההנחיות (ACS: גברים שחורים; EAU: מוצא אפריקאי); לא נמצאו נתונים אם הסיכון המוגבר חל על יוצאי אתיופיה.</li>
     </ul>
-    <p>בסיס: המלצות כוח המשימה הישראלי (הר"י, אוקטובר 2022), ומעליהן עדכוני סל ותדריך החיסונים של משרד הבריאות. מעקב סוכרת וטרום סוכרת: ADA Standards of Care 2026 ומדדי האיכות הלאומיים. יתר לחץ דם: הנחיות הר"י 2026 (מהדורה שנייה, יוני 2026). שומנים: הנחיות הר"י 2020, ESC/EAS 2025 ו-ACC/AHA 2026. SCORE2, SCORE2-OP ו-SCORE2-Diabetes: המקדמים והכיול מהמאמרים המקוריים, והחישוב משחזר את הדוגמאות שפורסמו. כל אלה אומתו ברשת ב-18.11.2026; עצם, CKD ומחלות דלקתיות ב-19.11.2026; השמנה, כבד, אלכוהול, OSA, סקר גנטי, ל"ד בעודף משקל, הדרכה בסוכרת, כלמידיה, HPV ו-Shingrix בהיריון, ואחרי ביקורת בטיחות וראיות גם היריון ותרופות, חיסון חי בדיכוי חיסוני, RSV בהיריון, SBP 180 ו-CKD בקטגוריית הסיכון, MSM, קולונוסקופיה בסיכון מוגבר ונשאיות BRCA, ב-20.11.2026. ב-21.11.2026 נבדקו כל המקורות מחדש: הוחלפו מקורות חדשותיים ומשניים במקורות ראשוניים כשאפשר, תוקנו טענות שלא נמצאו במקור (קבוצות הסיכון לחומצה פולית, מרווח Shingrix, FRAX, GIOP, חלבון ב-CKD), ונוספו סטטין ב-CKD (KDIGO) ובמניעה ראשונית, אספירין ועיניים בהיריון עם סוכרת, ותדריך הקורונה של נובמבר 2026. ב-2.12.2026 עודכן סקר ה-PSA לפי ACS 2026, AUA/SUO (עדכון 2026), EAU ו-USPSTF 2018, ונוסף צ'יפ לסיכון לסרטן ערמונית. ב-9.12.2026 נוספו לשורת ה-LDCT נקודות לשיחה ותנאי הפסקה (USPSTF 2021) ותנאי הסל, והצ'יפים של שנות הקופסה ושל הפסקת העישון אוחדו לצ'יפ אחד. באותו יום אספירין למניעת רעלת היריון הורחב גם למחלת כליה ונוספו שאר גורמי הסיכון הגבוה (USPSTF 2021), ובהיריון הותאמו פרופיל השומנים, Lp(a) וסקר הסוכרת, ו-SCORE2 לא מחושב (NLA 2024; ADA 2026, 2.31). נוספה גם שורת החלטה משותפת לסקר סרטן המעי הגס בגיל 75–85 בסיכון רגיל (USPSTF 2021). ב-10.12.2026 הגופן הוחלף לגופן המערכת, בלי פנייה לשרת חיצוני; תצוגת השלבים אוחדה ל-4 שלבים; סקר צוואר הרחם מגיל 65 הפך לשאלה; ו-Lp(a) מוצג עד גיל 75. הסיכום לרשומה והצ'קליסט למטופל הוחלפו בתוכנית עבודה אחת, עם תרגום מובנה לאנגלית, לערבית ולרוסית. כלי עזר שאינו מחליף שיקול דעת קליני. נתוני המטופל לא נשמרים ולא נשלחים; "מטופל חדש" מוחק אותם מיד, והמסך מתנקה גם אוטומטית אחרי 40 דקות ללא פעילות. כדאי לרענן פעם בשנה, אחרי פרסום הסל.</p>
+    <p>בסיס: המלצות כוח המשימה הישראלי (הר"י, אוקטובר 2022), ומעליהן עדכוני סל ותדריך החיסונים של משרד הבריאות. מעקב סוכרת וטרום סוכרת: ADA Standards of Care 2026 ומדדי האיכות הלאומיים. יתר לחץ דם: הנחיות הר"י 2026 (מהדורה שנייה, יוני 2026). שומנים: הנחיות הר"י 2020, ESC/EAS 2025 ו-ACC/AHA 2026. SCORE2, SCORE2-OP ו-SCORE2-Diabetes: המקדמים והכיול מהמאמרים המקוריים, והחישוב משחזר את הדוגמאות שפורסמו. כל אלה אומתו ברשת ב-18.11.2026; עצם, CKD ומחלות דלקתיות ב-19.11.2026; השמנה, כבד, אלכוהול, OSA, סקר גנטי, ל"ד בעודף משקל, הדרכה בסוכרת, כלמידיה, HPV ו-Shingrix בהיריון, ואחרי ביקורת בטיחות וראיות גם היריון ותרופות, חיסון חי בדיכוי חיסוני, RSV בהיריון, SBP 180 ו-CKD בקטגוריית הסיכון, MSM, קולונוסקופיה בסיכון מוגבר ונשאיות BRCA, ב-20.11.2026. ב-21.11.2026 נבדקו כל המקורות מחדש: הוחלפו מקורות חדשותיים ומשניים במקורות ראשוניים כשאפשר, תוקנו טענות שלא נמצאו במקור (קבוצות הסיכון לחומצה פולית, מרווח Shingrix, FRAX, GIOP, חלבון ב-CKD), ונוספו סטטין ב-CKD (KDIGO) ובמניעה ראשונית, אספירין ועיניים בהיריון עם סוכרת, ותדריך הקורונה של נובמבר 2026. ב-2.12.2026 עודכן סקר ה-PSA לפי ACS 2026, AUA/SUO (עדכון 2026), EAU ו-USPSTF 2018, ונוסף צ'יפ לסיכון לסרטן ערמונית. ב-9.12.2026 נוספו לשורת ה-LDCT נקודות לשיחה ותנאי הפסקה (USPSTF 2021) ותנאי הסל, והצ'יפים של שנות הקופסה ושל הפסקת העישון אוחדו לצ'יפ אחד. באותו יום אספירין למניעת רעלת היריון הורחב גם למחלת כליה ונוספו שאר גורמי הסיכון הגבוה (USPSTF 2021), ובהיריון הותאמו פרופיל השומנים, Lp(a) וסקר הסוכרת, ו-SCORE2 לא מחושב (NLA 2024; ADA 2026, 2.31). נוספה גם שורת החלטה משותפת לסקר סרטן המעי הגס בגיל 75–85 בסיכון רגיל (USPSTF 2021). ב-10.12.2026 הגופן הוחלף לגופן המערכת, בלי פנייה לשרת חיצוני; תצוגת השלבים אוחדה ל-4 שלבים; סקר צוואר הרחם מגיל 65 הפך לשאלה; ו-Lp(a) מוצג עד גיל 75. הסיכום לרשומה והצ'קליסט למטופל הוחלפו בתוכנית עבודה אחת, עם תרגום מובנה לאנגלית, לערבית ולרוסית. באותו יום שורת הפעילות הגופנית הפכה לשאלה קצרה (PAVS) בקבוצת "לשאול", עם ייעוץ לפי WHO 2020, ומגיל 65 גם הפניה לתוכנית אימון בסיכון לנפילות (USPSTF 2024). בשורות צפיפות העצם נוסף כפתור לחישוב FRAX באתר הרשמי, והנתונים שנכנסים לחישוב מסומנים; האפליקציה לא מעבירה לאתר נתונים. כלי עזר שאינו מחליף שיקול דעת קליני. נתוני המטופל לא נשמרים ולא נשלחים; "מטופל חדש" מוחק אותם מיד, והמסך מתנקה גם אוטומטית אחרי 40 דקות ללא פעילות. כדאי לרענן פעם בשנה, אחרי פרסום הסל.</p>
   </details>
 
       <details class="foot">
@@ -647,6 +653,9 @@ textarea{width:100%;min-height:8.5rem;font:inherit;font-size:.84rem;border:1px s
       <li>USPSTF 2021: Lung Cancer, Screening (LDCT שנתי בגיל 50–80, 20 שנות קופסה ומעלה, מעשן/ת או הפסיק/ה ב-15 השנים האחרונות, B; להפסיק אחרי 15 שנה בלי עישון, או במחלה שמגבילה תוחלת חיים או את היכולת או הנכונות לניתוח מרפא; shared decision-making). <a target="_blank" rel="noopener" href="https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/lung-cancer-screening">קישור</a></li>
       <li>USPSTF 2021: Aspirin Use to Prevent Preeclampsia and Related Morbidity and Mortality (B). גורמי סיכון גבוה: רעלת היריון קודמת, היריון מרובה עוברים, יל"ד כרוני, סוכרת סוג 1 או 2 מלפני ההיריון, מחלת כליה ומחלה אוטואימונית (SLE, APS); גורם אחד מספיק. ‏81 מ"ג ליום אחרי שבוע 12. <a target="_blank" rel="noopener" href="https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/low-dose-aspirin-use-for-the-prevention-of-morbidity-and-mortality-from-preeclampsia-preventive-medication">קישור</a></li>
       <li>National Lipid Association: Lipid Management in Pregnancy and Lactation (אפריל 2024). פרופיל שומנים עדכני לפני ההיריון או בביקור הראשון; השומנים, וגם Lp(a), עולים פיזיולוגית בהיריון; מדידת Lp(a) סבירה אם לא נמדד; אחרי הלידה הטריגליצרידים חוזרים לבסיס תוך ימים ושאר הליפופרוטאינים תוך כחודש. <a target="_blank" rel="noopener" href="https://www.lipid.org/resource/lipid-management-in-pregnancy-and-lactation/">קישור</a></li>
+      <li>WHO 2020: Guidelines on Physical Activity and Sedentary Behaviour (150–300 דקות בשבוע בעצימות בינונית או 75–150 בעצימות גבוהה; אימון כוח יומיים בשבוע ומעלה; מגיל 65 פעילות משולבת עם שיווי משקל וכוח, 3 ימים בשבוע ומעלה; להפחית ישיבה). <a target="_blank" rel="noopener" href="https://www.ncbi.nlm.nih.gov/books/NBK566048/">NCBI Bookshelf</a>. תקציר: <a target="_blank" rel="noopener" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7719906/">Br J Sports Med 2020</a></li>
+      <li>Physical Activity "Vital Sign" (PAVS): שתי שאלות, ימים בשבוע ודקות בכל פעם, פחות מ-30 שניות; התאמה טובה לשאלון ארוך ומתוקף (r=0.71). Ball TJ et al., Prev Chronic Dis 2016. <a target="_blank" rel="noopener" href="https://cdc.gov/PCD/issues/2016/15_0228.htm">קישור</a></li>
+      <li>USPSTF 2024: Falls Prevention in Community-Dwelling Older Adults, Interventions (מגיל 65 בסיכון לנפילות: תוכנית אימון, B; התערבות רב-גורמית לפי החלטה אישית, C). <a target="_blank" rel="noopener" href="https://uspreventiveservicestaskforce.org/uspstf/recommendation/falls-prevention-community-dwelling-older-adults-interventions">קישור</a></li>
     </ol>
   </details>
       <p class="appver">גרסה 10.12.2026 (מותאם לשימוש מהיר במובייל). הכלי לא שולח נתונים: הכול מחושב בדפדפן. עובד גם בלי אינטרנט; כשיש חיבור, העדכונים נטענים לבד.</p>
@@ -797,9 +806,9 @@ var ROWS={
  cervix:{t:'סקר צוואר הרחם',k:'refer',lay:'בדיקת HPV לצוואר הרחם',tier:1},
  cervixQ:{t:'צוואר הרחם: נבדקה ב-10 השנים האחרונות?',k:'ask',lay:'בדיקת HPV לצוואר הרחם, אם לא נבדקת ב-10 השנים האחרונות',tier:3},
  brca:{t:'סקר BRCA1/2',k:'refer',lay:'בדיקת דם גנטית ל-BRCA'},
- dexa:{t:'צפיפות עצם (DEXA)',k:'refer',lay:'בדיקת צפיפות עצם',tier:1},
- osteoRisk:{t:'סיכון לאוסטאופורוזיס',k:'ask',lay:'הערכת סיכון לשבר'},
- boneSteroid:{t:'עצם: סטרואידים ומחלה דלקתית',k:'refer',lay:'בדיקת צפיפות עצם',tier:1},
+ dexa:{t:'צפיפות עצם (DEXA)',k:'refer',lay:'בדיקת צפיפות עצם',tier:1,calc:'frax'},
+ osteoRisk:{t:'סיכון לאוסטאופורוזיס',k:'ask',lay:'הערכת סיכון לשבר',calc:'frax'},
+ boneSteroid:{t:'עצם: סטרואידים ומחלה דלקתית',k:'refer',lay:'בדיקת צפיפות עצם',tier:1,calc:'frax'},
  crcHigh:{t:'סרטן המעי הגס (סיכון מוגבר)',k:'refer',lay:'קולונוסקופיה',tier:1},
  crc:{t:'סרטן המעי הגס',k:'lab',lay:'בדיקת דם סמוי בצואה (FIT)',sh:'FIT',tier:1},
  ldct:{t:'סרטן ריאה: LDCT',k:'refer',lay:'CT ריאות במינון קרינה נמוך (LDCT)',tier:1},
@@ -834,7 +843,7 @@ var ROWS={
  quit:{t:'גמילה מעישון',k:'ask',lay:'גמילה מעישון',tier:1},
  folic:{t:'חומצה פולית',k:'target',lay:'חומצה פולית',tier:1},
  ironPreg:{t:'ברזל בהיריון',k:'target',lay:'ברזל בהיריון'},
- exercise:{t:'פעילות גופנית',k:'guide',lay:'פעילות גופנית'},
+ exercise:{t:'פעילות גופנית',k:'ask',lay:'פעילות גופנית'},
  ckdDiet:{t:'תזונה ב-CKD',k:'refer',lay:'ייעוץ תזונה במחלת כליות'},
  diet:{t:'הפניה לדיאטנית',k:'refer',lay:'הפניה לדיאטנית'},
  vitD:{t:'ויטמין D וסידן',k:'guide',lay:'ויטמין D וסידן'},
@@ -1039,8 +1048,9 @@ var TX={
  /* ברזל בהיריון */
  'ironPreg.1':'30 מ"ג ליום מהחודש הרביעי ועד 6 שבועות אחרי הלידה.',
  /* פעילות גופנית */
- 'exercise.1':'150 דקות אירובי בעצימות בינונית בשבוע. או 75 דקות בעצימות גבוהה. אימון כוח 2–3 פעמים בשבוע.',
- 'exercise.2':' מגיל 65: להוסיף אימון שיווי משקל 3 פעמים בשבוע.',
+ 'exercise.1':'לשאול: כמה ימים בשבוע יש פעילות בעצימות בינונית ומעלה (הליכה מהירה; מתנשפים אבל יכולים לדבר), וכמה דקות בכל פעם? ימים כפול דקות מתחת ל-150: לייעץ. יעד: 150–300 דקות בשבוע בעצימות בינונית, או 75–150 בעצימות גבוהה, ואימון כוח לפחות פעמיים בשבוע. מתחת ליעד: כל תוספת מועילה, ולהפחית ישיבה.',
+ 'exercise.2':' מגיל 65: גם פעילות משולבת שמדגישה שיווי משקל וכוח, לפחות 3 ימים בשבוע. בסיכון לנפילות: הפניה לתוכנית אימון של הליכה, שיווי משקל וכוח (USPSTF 2024, B).',
+ 'exercise.3':' יל"ד או דיסליפידמיה: הפניה לייעוץ התנהגותי אינטנסיבי לתזונה ולפעילות (USPSTF 2020, B).',
  /* תזונה ב-CKD */
  'ckdDiet.1':'הפניה לדיאטנית. נתרן: פחות מ-2 גרם ליום (KDIGO 2024, 3.3.2.1). חלבון: 0.8 גרם לק"ג ליום ב-G3 עד G5. אשלגן, זרחן ונוזלים: לפי הבדיקות והשלב, עם הדיאטנית.',
  /* הפניה לדיאטנית */
@@ -1199,6 +1209,29 @@ function add(list,id,text,tag,fund,src,qi,freq){
   var it={id:id,title:r?r.t:id,text:text,tag:tag,fund:fund||'',src:src||[1],qi:!!qi,freq:freq||''};
   list.push(it); return it;
 }
+/* מחשבון חיצוני: קישור בלבד. בכתובת אין נתוני מטופל, ו-noreferrer לא שולח לאתר מאיפה הגיעו */
+var CALC={frax:{href:'https://www.fraxplus.org/calculation-tool',lbl:'חישוב FRAX באתר הרשמי',note:'לבחור Israel ברשימת המדינות. האפליקציה לא מעבירה לאתר נתונים.',
+  legend:'מסומן: נכנס לחישוב. ב-FRAX: עישון נוכחי; אלכוהול 3 יחידות ביום ומעלה; סטרואידים 5 מ"ג פרדניזולון ביום ומעלה, 3 חודשים ומעלה (גם בעבר); שבר קודם בבגרות; RA ו-IBD (אוסטאופורוזיס משנית).',
+  terms:['שבר אוסטאופורוטי קודם','שבר ירך אצל הורה','BMI מתחת ל-19','משקל נמוך','אלכוהול מוגבר','עישון','סטרואידים','T-score','RA','IBD']}};
+/* סימון מונחי FRAX בטקסט שכבר עבר esc: כל מונח פעם אחת בשורה של המלצה; מונח לטיני רק כמילה שלמה */
+function markTerms(h,terms,used){
+  terms.forEach(function(t){
+    if(used[t]) return;
+    var i=-1, from=0, lat=/^[A-Za-z]/.test(t);
+    while((i=h.indexOf(t,from))>=0){
+      var b=h.charAt(i-1), a=h.charAt(i+t.length);
+      if(!lat || (!/[A-Za-z]/.test(b) && !/[A-Za-z]/.test(a))) break;
+      from=i+1;
+    }
+    if(i<0) return;
+    used[t]=1; h=h.slice(0,i)+'<mark class="fx">'+t+'</mark>'+h.slice(i+t.length);
+  });
+  return h;
+}
+function calcLink(id){
+  var c=CALC[id]; if(!c) return '';
+  return '<div class="calc"><a class="calc-btn" href="'+c.href+'" target="_blank" rel="noopener noreferrer" aria-label="'+c.lbl+' (נפתח בלשונית חדשה)">'+c.lbl+' <span aria-hidden="true">↗</span></a><span class="calc-note">'+c.note+'</span>'+(c.legend?'<span class="calc-note calc-legend"><mark class="fx">'+c.legend.slice(0,c.legend.indexOf(':'))+'</mark>'+c.legend.slice(c.legend.indexOf(':'))+'</span>':'')+'</div>';
+}
 function checkRows(){
   var seen={}, K={target:1,ask:1,clinic:1,lab:1,refer:1,vax:1,guide:1};
   Object.keys(ROWS).forEach(function(id){
@@ -1207,6 +1240,7 @@ function checkRows(){
     if(seen[r.t]) ROWERR.push('ROWS.'+id+': same name as '+seen[r.t]); seen[r.t]=id;
     if(r.tier && r.tier!==1 && r.tier!==3) ROWERR.push('ROWS.'+id+': tier');
     if(r.cond && !CONDLBL[r.cond]) ROWERR.push('ROWS.'+id+': cond');
+    if(r.calc && !CALC[r.calc]) ROWERR.push('ROWS.'+id+': calc');
     ['en','ar','ru'].forEach(function(l){ if(r.lay && trLookup(I18N[l],r.lay)==null) ROWERR.push('ROWS.'+id+': no '+l+' name'); });
   });
   TOPRANK.forEach(function(id){ if(!ROWS[id]) ROWERR.push('TOPRANK: '+id); });
@@ -1398,7 +1432,10 @@ function rowsCounsel(ctx,c){
   /* בלי תכנון היריון: קודם שואלים על תכנון היריון ואמצעי מניעה, ולכן בקבוצת "לשאול" */
   else if(F && a<=45) add(c,'folic',tx('folic.4'),'rec','',[1],false,'יומי').kind='ask';
   if(F && p.preg) add(c,'ironPreg',tx('ironPreg.1'),'rec','',[1],false,'יומי');
-  add(c,'exercise',tx('exercise.1')+(a>=65?tx('exercise.2'):''),'rec','',[1],false,'שבועי');
+  /* פעילות גופנית: שאלה קצרה (PAVS) וייעוץ לפי WHO 2020. מגיל 65 גם שיווי משקל ונפילות (USPSTF 2024).
+     יל"ד או דיסליפידמיה: ייעוץ אינטנסיבי (USPSTF 2020); עם BMI 25 ומעלה הוא כבר בשורת ההפניה לדיאטנית או בשורות הסוכרת וטרום הסוכרת. */
+  var exHi=(HTN || ctx.LIP) && !p.bmi25;
+  add(c,'exercise',tx('exercise.1')+(a>=65?tx('exercise.2'):'')+(exHi?tx('exercise.3'):''),'rec','',[1,75,76].concat(a>=65?[77]:[]).concat(exHi?[41]:[]),false,'תשאול');
   if(CKD) add(c,'ckdDiet',tx('ckdDiet.1'),'rec','',[35],false,'');
   if(p.bmi25 && !DM && !PRE && PG) add(c,'diet',tx('diet.1'),'rec','',[40,41],false,'');
   else if(p.bmi25 && !DM && !PRE){
@@ -1824,7 +1861,8 @@ function targetValue(t){
 /* טקסט הפירוט: משפט בכל שורה, והתווית שלפני הנקודתיים (עד 42 תווים, לא בתוך סוגריים) מודגשת.
    טקסט ארוך (מעל 350 תווים ו-5 משפטים ומעלה): 3 שורות, והשאר תחת "פרטים נוספים". התוכן עצמו לא משתנה. */
 function splitLines(t){ return t ? t.replace(/([.!?])\s+(?=\S)/g,'$1\u0001').split('\u0001') : []; }
-function fmtLine(s){
+function fmtLine(s,mk){
+  var E=mk?function(x){ return mk(esc(x)); }:esc;
   if(/^\([^()]*\)\.?$/.test(s)) return '<li class="tx-src">'+esc(s)+'</li>';
   var d=0, cut=-1;
   for(var i=0;i<s.length-1 && i<43;i++){
@@ -1832,14 +1870,14 @@ function fmtLine(s){
     if(c==='(') d++; else if(c===')') d=Math.max(0,d-1);
     else if(c===':' && !d && s.charAt(i+1)===' '){ cut=i; break; }
   }
-  if(cut>0 && s.slice(0,cut).indexOf(';')<0) return '<li><b>'+esc(s.slice(0,cut+1))+'</b>'+esc(s.slice(cut+1))+'</li>';
-  return '<li>'+esc(s)+'</li>';
+  if(cut>0 && s.slice(0,cut).indexOf(';')<0) return '<li><b>'+E(s.slice(0,cut+1))+'</b>'+E(s.slice(cut+1))+'</li>';
+  return '<li>'+E(s)+'</li>';
 }
-function fmtText(t,key){
+function fmtText(t,key,mk){
   var L=splitLines(t); if(!L.length) return '';
-  var cut=(t.length>350 && L.length>=5)?3:L.length;
-  var h='<ul class="tx">'+L.slice(0,cut).map(fmtLine).join('')+'</ul>';
-  if(cut<L.length) h+='<details class="tx-more" data-key="__more__'+key+'"><summary>פרטים נוספים ('+(L.length-cut)+')</summary><ul class="tx">'+L.slice(cut).map(fmtLine).join('')+'</ul></details>';
+  var cut=(t.length>350 && L.length>=5)?3:L.length, F=function(x){ return fmtLine(x,mk); };
+  var h='<ul class="tx">'+L.slice(0,cut).map(F).join('')+'</ul>';
+  if(cut<L.length) h+='<details class="tx-more" data-key="__more__'+key+'"><summary>פרטים נוספים ('+(L.length-cut)+')</summary><ul class="tx">'+L.slice(cut).map(F).join('')+'</ul></details>';
   return h;
 }
 /* שורה: עיגול סימון, כותרת (וביעד גם הערך), ועמודת תדירות. לחיצה על השורה פותחת פירוט ומקור. */
@@ -1859,7 +1897,9 @@ function renderItem(it,compact,grp,opt){
   h+='<details data-key="'+(opt.keyPrefix||'')+k+'"><summary><span class="main"><span class="t">'+k+'</span>'+(val?'<span class="b">'+esc(val)+'</span>':'')+'</span>'+(meta.length?'<span class="mt">'+meta.join('')+'</span>':'')+CHEV+'</summary><div class="more">';
   /* ביעד: המשפט הראשון כבר מוצג מתחת לכותרת, ולכן לא חוזר בפירוט */
   var body=val && firstSentence(it.text).replace(/\.$/,'')===val ? rest(it.text) : it.text;
-  h+=fmtText(body,(opt.keyPrefix||'')+k);
+  var rw=ROWS[it.id], cc=rw && rw.calc && CALC[rw.calc], used={};
+  h+=fmtText(body,(opt.keyPrefix||'')+k,cc && cc.terms?function(x){ return markTerms(x,cc.terms,used); }:null);
+  if(cc) h+=calcLink(rw.calc);
   if(it.tag!=='info') h+='<div class="st-row" role="group" aria-label="סטטוס '+k+'"><span class="st-lbl">סטטוס:</span>'+['ok','ord','dec'].map(function(x){ return '<button type="button" class="st-btn" data-key="'+k+'" data-st="'+x+'" aria-pressed="'+(st===x)+'">'+STL[x]+'</button>'; }).join('')+'</div>';
   h+='<p class="meta">'+(it.fund==='בסל'?'בסל · ':'')+'מקור '+srcLinks(it.src)+'</p></div></details>'+srcBtn(it)+'</div>';
   return h;
