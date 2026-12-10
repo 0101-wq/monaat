@@ -1,15 +1,16 @@
-/* מונעת בביקור: עבודה בלי אינטרנט. הדף נטען מהרשת כשיש חיבור (כך מתקבלים עדכונים), ומהזיכרון כשאין. */
-const VERSION = 'monaat-2026-11-20';
-const FONTS = 'monaat-fonts';
+/* מונעת בביקור: עבודה בלי אינטרנט. הדף נטען מהרשת כשיש חיבור (כך מתקבלים עדכונים), ומהזיכרון כשאין.
+   גרסה חדשה של האפליקציה: לשנות את VERSION, ואז המטמון הישן נמחק. האפליקציה לא פונה לשרתים אחרים. */
+const VERSION = 'monaat-2026-12-10';
 const CORE = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png',
   './icons/maskable-512.png', './icons/apple-touch-icon.png', './icons/favicon-32.png'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(VERSION).then(c => c.addAll(CORE)).then(() => self.skipWaiting()));
 });
+/* כל מטמון אחר נמחק, כולל הגופנים של Google שגרסאות קודמות שמרו */
 self.addEventListener('activate', e => {
   e.waitUntil(caches.keys()
-    .then(keys => Promise.all(keys.filter(k => k !== VERSION && k !== FONTS).map(k => caches.delete(k))))
+    .then(keys => Promise.all(keys.filter(k => k !== VERSION).map(k => caches.delete(k))))
     .then(() => self.clients.claim()));
 });
 function withTimeout(p, ms) {
@@ -32,13 +33,6 @@ self.addEventListener('fetch', e => {
     e.respondWith(caches.match(req).then(hit => hit || fetch(req).then(r => {
       if (r.ok) { const copy = r.clone(); caches.open(VERSION).then(c => c.put(req, copy)); }
       return r;
-    })));
-    return;
-  }
-  if (url.hostname === 'fonts.googleapis.com' || url.hostname === 'fonts.gstatic.com') {
-    e.respondWith(caches.open(FONTS).then(c => c.match(req).then(hit => {
-      const net = fetch(req).then(r => { c.put(req, r.clone()); return r; }).catch(() => hit);
-      return hit || net;
     })));
   }
 });
